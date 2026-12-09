@@ -24,7 +24,7 @@
 
 I built Maiia's **Kafka consumer** and the **patient-record merge**.
 
-Before that, **first developer** at **Kanta** (**Laravel**, **Vue 2**), **December 2021 – February 2024**.
+Before that, **first developer** *(hired, not counting the founders !)* at [**Kanta**](https://www.kanta.fr/) (**Laravel**, **Vue 2**), **December 2021 – February 2024**.
 
 **Employers code stays private.** The repos below are the public ones.
 
