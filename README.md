@@ -22,7 +22,7 @@
 
 **Full-stack developer** at **Cegedim Santé**, on [**Maiia Médecin**](https://www.cegedim-sante.com/solutions-sante-cegedim/solutions-web/maiia-medecin/), since **April 2024**.
 
-I built Maiia's **Kafka consumer** and the **patient-record merge**.
+Among many things, I built Maiia's intiial **Kafka consumer**, implemented the FHIR bundle (whole patient's file) into the doctor's **AI assistant**, and created and maintained the (most complex !) **patient-record merge algorithm**.
 
 Before that, **first developer** *(hired, not counting the founders !)* at [**Kanta**](https://www.kanta.fr/) (**Laravel**, **Vue 2**), **December 2021 – February 2024**.
 
